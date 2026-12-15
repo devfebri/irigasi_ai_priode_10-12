@@ -1,0 +1,107 @@
+{
+  "jumlah_fitur": 73,
+  "kelompok_fitur": {
+    "mentah Node 1-2 + hujan": 9,
+    "waktu": 11,
+    "target saat ini (kt_avg)": 1,
+    "lag kt_avg": 8,
+    "lag per node": 6,
+    "lag udara/suhu/hujan": 9,
+    "rolling kt": 12,
+    "rolling hujan": 3,
+    "diff kt_avg": 4,
+    "EWM": 3,
+    "rata-rata node": 3,
+    "VPD": 3,
+    "selisih node": 1
+  },
+  "split_2node": {
+    "60m": {
+      "n_total": 5609,
+      "n_train": 4487,
+      "n_test": 1122,
+      "train_awal": "2026-10-19 19:25:30",
+      "train_akhir": "2026-10-27 01:36:39",
+      "test_awal": "2026-10-27 01:37:39",
+      "test_akhir": "2026-10-29 15:11:03",
+      "segmen_test": [
+        31,
+        33,
+        34,
+        37
+      ]
+    },
+    "180m": {
+      "n_total": 4452,
+      "n_train": 3561,
+      "n_test": 891,
+      "train_awal": "2026-10-19 19:25:30",
+      "train_akhir": "2026-10-26 22:44:38",
+      "test_awal": "2026-10-26 22:45:38",
+      "test_akhir": "2026-10-29 13:11:00",
+      "segmen_test": [
+        31,
+        33,
+        37
+      ]
+    },
+    "360m": {
+      "n_total": 2972,
+      "n_train": 2377,
+      "n_test": 595,
+      "train_awal": "2026-10-19 19:25:30",
+      "train_akhir": "2026-10-26 20:49:31",
+      "test_awal": "2026-10-26 20:50:31",
+      "test_akhir": "2026-10-27 21:19:16",
+      "segmen_test": [
+        31,
+        33
+      ]
+    }
+  },
+  "jumlah_fitur_sens3": 83,
+  "split_sens3": {
+    "60m": {
+      "n_total": 5278,
+      "n_train": 4222,
+      "n_test": 1056,
+      "train_awal": "2026-10-19 19:25:30",
+      "train_akhir": "2026-10-27 01:21:39",
+      "test_awal": "2026-10-27 01:22:39",
+      "test_akhir": "2026-10-29 13:50:01",
+      "segmen_test": [
+        34,
+        36,
+        37,
+        40
+      ]
+    },
+    "180m": {
+      "n_total": 4152,
+      "n_train": 3321,
+      "n_test": 831,
+      "train_awal": "2026-10-19 19:25:30",
+      "train_akhir": "2026-10-26 22:54:38",
+      "test_awal": "2026-10-26 22:55:38",
+      "test_akhir": "2026-10-28 00:19:24",
+      "segmen_test": [
+        34,
+        36
+      ]
+    },
+    "360m": {
+      "n_total": 2722,
+      "n_train": 2177,
+      "n_test": 545,
+      "train_awal": "2026-10-19 19:25:30",
+      "train_akhir": "2026-10-27 12:07:15",
+      "test_awal": "2026-10-27 12:08:15",
+      "test_akhir": "2026-10-27 21:19:16",
+      "segmen_test": [
+        36
+      ]
+    }
+  },
+  "baris_sens3_valid": 10937,
+  "segmen_sens3": 41
+}

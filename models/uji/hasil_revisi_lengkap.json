@@ -1,0 +1,966 @@
+{
+  "tabel_perbandingan": [
+    {
+      "Horizon": "60m",
+      "Model": "Random Forest",
+      "MAE(%)": 1.2806,
+      "RMSE(%)": 2.0653,
+      "R2": 0.256,
+      "MAPE(%)": 1.6
+    },
+    {
+      "Horizon": "60m",
+      "Model": "XGBoost",
+      "MAE(%)": 1.5521,
+      "RMSE(%)": 2.246,
+      "R2": 0.1202,
+      "MAPE(%)": 1.93
+    },
+    {
+      "Horizon": "60m",
+      "Model": "LightGBM",
+      "MAE(%)": 1.5294,
+      "RMSE(%)": 2.2618,
+      "R2": 0.1077,
+      "MAPE(%)": 1.9
+    },
+    {
+      "Horizon": "60m",
+      "Model": "Persistensi",
+      "MAE(%)": 1.1484,
+      "RMSE(%)": 2.3875,
+      "R2": 0.0058,
+      "MAPE(%)": 1.43
+    },
+    {
+      "Horizon": "180m",
+      "Model": "Random Forest",
+      "MAE(%)": 1.9139,
+      "RMSE(%)": 2.5702,
+      "R2": -0.6474,
+      "MAPE(%)": 2.38
+    },
+    {
+      "Horizon": "180m",
+      "Model": "XGBoost",
+      "MAE(%)": 2.1259,
+      "RMSE(%)": 2.8466,
+      "R2": -1.0207,
+      "MAPE(%)": 2.64
+    },
+    {
+      "Horizon": "180m",
+      "Model": "LightGBM",
+      "MAE(%)": 1.9498,
+      "RMSE(%)": 2.7189,
+      "R2": -0.8434,
+      "MAPE(%)": 2.43
+    },
+    {
+      "Horizon": "180m",
+      "Model": "Persistensi",
+      "MAE(%)": 1.7239,
+      "RMSE(%)": 2.7974,
+      "R2": -0.9514,
+      "MAPE(%)": 2.13
+    },
+    {
+      "Horizon": "360m",
+      "Model": "Random Forest",
+      "MAE(%)": 2.2184,
+      "RMSE(%)": 2.8824,
+      "R2": -3.6006,
+      "MAPE(%)": 2.73
+    },
+    {
+      "Horizon": "360m",
+      "Model": "XGBoost",
+      "MAE(%)": 2.1503,
+      "RMSE(%)": 2.9114,
+      "R2": -3.6937,
+      "MAPE(%)": 2.65
+    },
+    {
+      "Horizon": "360m",
+      "Model": "LightGBM",
+      "MAE(%)": 2.1501,
+      "RMSE(%)": 2.8328,
+      "R2": -3.4438,
+      "MAPE(%)": 2.65
+    },
+    {
+      "Horizon": "360m",
+      "Model": "Persistensi",
+      "MAE(%)": 2.7588,
+      "RMSE(%)": 3.6345,
+      "R2": -6.315,
+      "MAPE(%)": 3.4
+    }
+  ],
+  "model_terbaik_per_horizon": {
+    "60m": "Random Forest",
+    "180m": "Random Forest",
+    "360m": "LightGBM"
+  },
+  "model_vs_persistensi_rmse_persen": {
+    "60m": {
+      "Random Forest": -13.5,
+      "XGBoost": -5.93,
+      "LightGBM": -5.27
+    },
+    "180m": {
+      "Random Forest": -8.12,
+      "XGBoost": 1.76,
+      "LightGBM": -2.81
+    },
+    "360m": {
+      "Random Forest": -20.69,
+      "XGBoost": -19.9,
+      "LightGBM": -22.06
+    }
+  },
+  "status_irigasi_dasar": {
+    "model": "Random Forest",
+    "akurasi": 0.9019607843137255,
+    "n": 1122,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        289,
+        26,
+        0
+      ],
+      [
+        0,
+        0,
+        77,
+        723,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        1,
+        0
+      ]
+    ],
+    "labels": [
+      "KRITIS",
+      "WASPADA",
+      "OPTIMAL",
+      "LEMBAB",
+      "JENUH"
+    ],
+    "per_kelas": {
+      "KRITIS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 0.0,
+        "jumlah_diprediksi": 0.0
+      },
+      "WASPADA": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 1.0,
+        "jumlah_diprediksi": 0.0
+      },
+      "OPTIMAL": {
+        "precision": 0.7768817204301075,
+        "recall": 0.9174603174603174,
+        "f1": 0.8413391557496361,
+        "support_aktual": 315.0,
+        "jumlah_diprediksi": 372.0
+      },
+      "LEMBAB": {
+        "precision": 0.964,
+        "recall": 0.90375,
+        "f1": 0.9329032258064516,
+        "support_aktual": 800.0,
+        "jumlah_diprediksi": 750.0
+      },
+      "JENUH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 6.0,
+        "jumlah_diprediksi": 0.0
+      }
+    },
+    "distribusi_aktual": {
+      "KRITIS": 0,
+      "WASPADA": 1,
+      "OPTIMAL": 315,
+      "LEMBAB": 800,
+      "JENUH": 6
+    }
+  },
+  "status_irigasi_dasar_baris_gabungan": {
+    "akurasi": 0.8460144927536232,
+    "n": 552,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        289,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        77,
+        178,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0
+      ]
+    ],
+    "labels": [
+      "KRITIS",
+      "WASPADA",
+      "OPTIMAL",
+      "LEMBAB",
+      "JENUH"
+    ],
+    "per_kelas": {
+      "KRITIS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 0.0,
+        "jumlah_diprediksi": 0.0
+      },
+      "WASPADA": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 1.0,
+        "jumlah_diprediksi": 0.0
+      },
+      "OPTIMAL": {
+        "precision": 0.7768817204301075,
+        "recall": 0.993127147766323,
+        "f1": 0.8717948717948718,
+        "support_aktual": 291.0,
+        "jumlah_diprediksi": 372.0
+      },
+      "LEMBAB": {
+        "precision": 0.9888888888888889,
+        "recall": 0.6980392156862745,
+        "f1": 0.8183908045977012,
+        "support_aktual": 255.0,
+        "jumlah_diprediksi": 180.0
+      },
+      "JENUH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 5.0,
+        "jumlah_diprediksi": 0.0
+      }
+    }
+  },
+  "status_irigasi_peringatan_dini": {
+    "akurasi": 0.8460144927536232,
+    "n": 552,
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        289,
+        2,
+        0
+      ],
+      [
+        0,
+        0,
+        77,
+        178,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        0,
+        0
+      ]
+    ],
+    "labels": [
+      "KRITIS",
+      "WASPADA",
+      "OPTIMAL",
+      "LEMBAB",
+      "JENUH"
+    ],
+    "per_kelas": {
+      "KRITIS": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 0.0,
+        "jumlah_diprediksi": 0.0
+      },
+      "WASPADA": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 1.0,
+        "jumlah_diprediksi": 0.0
+      },
+      "OPTIMAL": {
+        "precision": 0.7768817204301075,
+        "recall": 0.993127147766323,
+        "f1": 0.8717948717948718,
+        "support_aktual": 291.0,
+        "jumlah_diprediksi": 372.0
+      },
+      "LEMBAB": {
+        "precision": 0.9888888888888889,
+        "recall": 0.6980392156862745,
+        "f1": 0.8183908045977012,
+        "support_aktual": 255.0,
+        "jumlah_diprediksi": 180.0
+      },
+      "JENUH": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "support_aktual": 5.0,
+        "jumlah_diprediksi": 0.0
+      }
+    },
+    "baris_dinaikkan_ke_waspada": 0
+  },
+  "kejadian_transisi": {
+    "parameter": {
+      "bertahan_menit": 30,
+      "jendela_peringatan_menit": 120,
+      "tenggang_maks_dihitung_menit": 360
+    },
+    "turun_melewati_70 (target status WASPADA/KRITIS)": {
+      "jumlah_kejadian": 0,
+      "aturan_dasar": {
+        "terdeteksi_aktif_sampai_transisi": 0,
+        "persen_terdeteksi": null,
+        "median_tenggang_menit": null,
+        "rata2_tenggang_menit": null,
+        "min_tenggang_menit": null,
+        "maks_tenggang_menit": null,
+        "pernah_ada_peringatan_dalam_jendela": 0,
+        "persen_pernah_ada_peringatan": null
+      },
+      "peringatan_dini": {
+        "terdeteksi_aktif_sampai_transisi": 0,
+        "persen_terdeteksi": null,
+        "median_tenggang_menit": null,
+        "rata2_tenggang_menit": null,
+        "min_tenggang_menit": null,
+        "maks_tenggang_menit": null,
+        "pernah_ada_peringatan_dalam_jendela": 0,
+        "persen_pernah_ada_peringatan": null
+      }
+    },
+    "turun_melewati_60 (target status KRITIS)": {
+      "jumlah_kejadian": 0,
+      "aturan_dasar": {
+        "terdeteksi_aktif_sampai_transisi": 0,
+        "persen_terdeteksi": null,
+        "median_tenggang_menit": null,
+        "rata2_tenggang_menit": null,
+        "min_tenggang_menit": null,
+        "maks_tenggang_menit": null,
+        "pernah_ada_peringatan_dalam_jendela": 0,
+        "persen_pernah_ada_peringatan": null
+      },
+      "peringatan_dini": {
+        "terdeteksi_aktif_sampai_transisi": 0,
+        "persen_terdeteksi": null,
+        "median_tenggang_menit": null,
+        "rata2_tenggang_menit": null,
+        "min_tenggang_menit": null,
+        "maks_tenggang_menit": null,
+        "pernah_ada_peringatan_dalam_jendela": 0,
+        "persen_pernah_ada_peringatan": null
+      }
+    }
+  },
+  "sensitivitas_node3": {
+    "60m": {
+      "rf_3node": {
+        "MAE": 0.5819591431873115,
+        "RMSE": 1.1791356330769411,
+        "R2": 0.4811149556455826
+      },
+      "persistensi_3node": {
+        "MAE": 0.7111742424242422,
+        "RMSE": 1.5716943290516328,
+        "R2": 0.0781085268366053
+      },
+      "rf_2node": {
+        "MAE": 1.280559925057256,
+        "RMSE": 2.0653141719664476,
+        "R2": 0.2560473704782349
+      },
+      "persistensi_2node": {
+        "MAE": 1.1483957219251337,
+        "RMSE": 2.387532605632644,
+        "R2": 0.0058048150299041534
+      },
+      "n_fitur_3node": 83,
+      "n_test_3node": 1056
+    },
+    "180m": {
+      "rf_3node": {
+        "MAE": 0.8911683913843027,
+        "RMSE": 1.3536754170404843,
+        "R2": 0.0025526228115424487
+      },
+      "persistensi_3node": {
+        "MAE": 1.1203369434416357,
+        "RMSE": 1.8654786776099028,
+        "R2": -0.8942682814040375
+      },
+      "rf_2node": {
+        "MAE": 1.9138611342554428,
+        "RMSE": 2.570239134812302,
+        "R2": -0.6473699429519506
+      },
+      "persistensi_2node": {
+        "MAE": 1.7239057239057238,
+        "RMSE": 2.7974054036095053,
+        "R2": -0.9514386074025913
+      },
+      "n_fitur_3node": 83,
+      "n_test_3node": 831
+    },
+    "360m": {
+      "rf_3node": {
+        "MAE": 0.994414603602487,
+        "RMSE": 1.3207840434611364,
+        "R2": -1.4718917032894065
+      },
+      "persistensi_3node": {
+        "MAE": 1.9290519877675818,
+        "RMSE": 2.491657845197274,
+        "R2": -7.797162660424595
+      },
+      "rf_2node": {
+        "MAE": 2.2184220630449034,
+        "RMSE": 2.882358687363662,
+        "R2": -3.600631659398931
+      },
+      "persistensi_2node": {
+        "MAE": 2.7588235294117647,
+        "RMSE": 3.6345101273137512,
+        "R2": -6.3149806471493175
+      },
+      "n_fitur_3node": 83,
+      "n_test_3node": 545
+    }
+  },
+  "pembersihan_data": {
+    "baris_awal": 78207,
+    "batas_waktu_data": "2026-10-19 08:50:06",
+    "dibuang_timestamp_invalid": 0,
+    "dibuang_duplikat": 58,
+    "dibuang_semua_sensor_tanah_nol": 801,
+    "batas_min_kelembaban_tanah": 10,
+    "invalid_dan_nan_tersisa_per_kolom": {
+      "kelembaban_tanah_1": {
+        "invalid": 16977,
+        "nan_tersisa": 16357
+      },
+      "kelembaban_tanah_2": {
+        "invalid": 9276,
+        "nan_tersisa": 8013
+      },
+      "kelembaban_tanah_3": {
+        "invalid": 3191,
+        "nan_tersisa": 2371
+      },
+      "tekanan_udara_1": {
+        "invalid": 1,
+        "nan_tersisa": 0
+      },
+      "tekanan_udara_2": {
+        "invalid": 66288,
+        "nan_tersisa": 65969
+      },
+      "tekanan_udara_3": {
+        "invalid": 11114,
+        "nan_tersisa": 10340
+      },
+      "kelembaban_udara_1": {
+        "invalid": 0,
+        "nan_tersisa": 0
+      },
+      "kelembaban_udara_2": {
+        "invalid": 10786,
+        "nan_tersisa": 9508
+      },
+      "kelembaban_udara_3": {
+        "invalid": 7815,
+        "nan_tersisa": 6985
+      },
+      "suhu_udara_1": {
+        "invalid": 0,
+        "nan_tersisa": 0
+      },
+      "suhu_udara_2": {
+        "invalid": 10788,
+        "nan_tersisa": 9509
+      },
+      "suhu_udara_3": {
+        "invalid": 7812,
+        "nan_tersisa": 6976
+      }
+    },
+    "outlier_aturan_lama": {
+      "kelembaban_tanah_1": {
+        "batas_bawah": 100.0,
+        "batas_atas": 100.0,
+        "jumlah_outlier": 129
+      },
+      "kelembaban_tanah_2": {
+        "batas_bawah": 0.0,
+        "batas_atas": 100.0,
+        "jumlah_outlier": 0
+      },
+      "kelembaban_tanah_3": {
+        "batas_bawah": 100.0,
+        "batas_atas": 100.0,
+        "jumlah_outlier": 653
+      }
+    },
+    "outlier_mode": "keep",
+    "baris_dibuang_kekosongan_panjang": {
+      "node1_kt_nan": 16358,
+      "node2_kt_nan": 8013,
+      "hanya_kolom_lain_nan": 43496,
+      "total_dibuang": 66101
+    },
+    "baris_valid": 11247,
+    "jumlah_segmen": 38,
+    "jumlah_segmen_ge_24jam": 0,
+    "persen_data_di_segmen_ge_24jam": 0.0,
+    "celah_terpanjang": {
+      "durasi": "0 days 20:42:39",
+      "dari": "2026-10-23 05:52:06",
+      "sampai": "2026-10-24 02:34:45"
+    },
+    "dua_deret_utama": [
+      {
+        "nama": "sebelum celah terpanjang",
+        "awal": "2026-10-19 08:52:06",
+        "akhir": "2026-10-23 05:52:06",
+        "baris": 5154
+      },
+      {
+        "nama": "sesudah celah terpanjang",
+        "awal": "2026-10-24 02:34:45",
+        "akhir": "2026-10-29 16:09:26",
+        "baris": 6093
+      }
+    ],
+    "periode_awal": "2026-10-19 08:52:06",
+    "periode_akhir": "2026-10-29 16:09:26",
+    "qc_node3": {
+      "node1": {
+        "jumlah_nol_mentah": 17795,
+        "lonjakan_abs_diff_gt20_mentah": 707,
+        "lonjakan_abs_diff_gt20_setelah_cleaning": 0,
+        "persen_waktu_ge_99_sejak_30sep": 100.0,
+        "n_sejak_30sep": 60990
+      },
+      "node2": {
+        "jumlah_nol_mentah": 10080,
+        "lonjakan_abs_diff_gt20_mentah": 1499,
+        "lonjakan_abs_diff_gt20_setelah_cleaning": 334,
+        "persen_waktu_ge_99_sejak_30sep": 29.485829667556068,
+        "n_sejak_30sep": 69335
+      },
+      "node3": {
+        "jumlah_nol_mentah": 3995,
+        "lonjakan_abs_diff_gt20_mentah": 918,
+        "lonjakan_abs_diff_gt20_setelah_cleaning": 0,
+        "persen_waktu_ge_99_sejak_30sep": 100.0,
+        "n_sejak_30sep": 74974
+      },
+      "node3_std_sejak_9okt": 0.0,
+      "node3_mean_sejak_9okt": 100.0,
+      "modus_mentah": {
+        "node1": 100.0,
+        "node2": 100.0,
+        "node3": 100.0
+      }
+    },
+    "kolom_pemodelan": [
+      "kelembaban_tanah_1",
+      "kelembaban_tanah_2",
+      "kelembaban_udara_1",
+      "kelembaban_udara_2",
+      "suhu_udara_1",
+      "suhu_udara_2",
+      "tekanan_udara_1",
+      "tekanan_udara_2",
+      "curah_hujan"
+    ]
+  },
+  "feature_engineering": {
+    "jumlah_fitur": 73,
+    "kelompok_fitur": {
+      "mentah Node 1-2 + hujan": 9,
+      "waktu": 11,
+      "target saat ini (kt_avg)": 1,
+      "lag kt_avg": 8,
+      "lag per node": 6,
+      "lag udara/suhu/hujan": 9,
+      "rolling kt": 12,
+      "rolling hujan": 3,
+      "diff kt_avg": 4,
+      "EWM": 3,
+      "rata-rata node": 3,
+      "VPD": 3,
+      "selisih node": 1
+    },
+    "split_2node": {
+      "60m": {
+        "n_total": 5609,
+        "n_train": 4487,
+        "n_test": 1122,
+        "train_awal": "2026-10-19 19:25:30",
+        "train_akhir": "2026-10-27 01:36:39",
+        "test_awal": "2026-10-27 01:37:39",
+        "test_akhir": "2026-10-29 15:11:03",
+        "segmen_test": [
+          31,
+          33,
+          34,
+          37
+        ]
+      },
+      "180m": {
+        "n_total": 4452,
+        "n_train": 3561,
+        "n_test": 891,
+        "train_awal": "2026-10-19 19:25:30",
+        "train_akhir": "2026-10-26 22:44:38",
+        "test_awal": "2026-10-26 22:45:38",
+        "test_akhir": "2026-10-29 13:11:00",
+        "segmen_test": [
+          31,
+          33,
+          37
+        ]
+      },
+      "360m": {
+        "n_total": 2972,
+        "n_train": 2377,
+        "n_test": 595,
+        "train_awal": "2026-10-19 19:25:30",
+        "train_akhir": "2026-10-26 20:49:31",
+        "test_awal": "2026-10-26 20:50:31",
+        "test_akhir": "2026-10-27 21:19:16",
+        "segmen_test": [
+          31,
+          33
+        ]
+      }
+    },
+    "jumlah_fitur_sens3": 83,
+    "split_sens3": {
+      "60m": {
+        "n_total": 5278,
+        "n_train": 4222,
+        "n_test": 1056,
+        "train_awal": "2026-10-19 19:25:30",
+        "train_akhir": "2026-10-27 01:21:39",
+        "test_awal": "2026-10-27 01:22:39",
+        "test_akhir": "2026-10-29 13:50:01",
+        "segmen_test": [
+          34,
+          36,
+          37,
+          40
+        ]
+      },
+      "180m": {
+        "n_total": 4152,
+        "n_train": 3321,
+        "n_test": 831,
+        "train_awal": "2026-10-19 19:25:30",
+        "train_akhir": "2026-10-26 22:54:38",
+        "test_awal": "2026-10-26 22:55:38",
+        "test_akhir": "2026-10-28 00:19:24",
+        "segmen_test": [
+          34,
+          36
+        ]
+      },
+      "360m": {
+        "n_total": 2722,
+        "n_train": 2177,
+        "n_test": 545,
+        "train_awal": "2026-10-19 19:25:30",
+        "train_akhir": "2026-10-27 12:07:15",
+        "test_awal": "2026-10-27 12:08:15",
+        "test_akhir": "2026-10-27 21:19:16",
+        "segmen_test": [
+          36
+        ]
+      }
+    },
+    "baris_sens3_valid": 10937,
+    "segmen_sens3": 41
+  },
+  "hiperparameter_dan_cv": {
+    "rf": {
+      "60m": {
+        "best_params": {
+          "max_depth": 9,
+          "max_features": 0.5,
+          "min_samples_leaf": 9,
+          "min_samples_split": 12,
+          "n_estimators": 105
+        },
+        "cv_rmse": 2.1883559859300914,
+        "oob_score": 0.7840347677680558
+      },
+      "180m": {
+        "best_params": {
+          "max_depth": 9,
+          "max_features": 0.5,
+          "min_samples_leaf": 9,
+          "min_samples_split": 12,
+          "n_estimators": 105
+        },
+        "cv_rmse": 2.186667865038017,
+        "oob_score": 0.7845810921491061
+      },
+      "360m": {
+        "best_params": {
+          "max_depth": 9,
+          "max_features": 0.5,
+          "min_samples_leaf": 9,
+          "min_samples_split": 12,
+          "n_estimators": 105
+        },
+        "cv_rmse": 2.8982658922356586,
+        "oob_score": 0.7591211171685459
+      }
+    },
+    "xgb": {
+      "60m": {
+        "best_params": {
+          "colsample_bytree": 0.8032795106962874,
+          "gamma": 0.34790640339544093,
+          "learning_rate": 0.1301702326739208,
+          "max_depth": 7,
+          "min_child_weight": 5,
+          "n_estimators": 545,
+          "reg_alpha": 0.2560465291496405,
+          "reg_lambda": 0.9529915503958759,
+          "subsample": 0.8580691161637799
+        },
+        "cv_rmse": 2.1496397654215493,
+        "n_estimators": 545
+      },
+      "180m": {
+        "best_params": {
+          "colsample_bytree": 0.8042989210310263,
+          "gamma": 0.2087055015743895,
+          "learning_rate": 0.04109509346590224,
+          "max_depth": 6,
+          "min_child_weight": 4,
+          "n_estimators": 371,
+          "reg_alpha": 0.12206276112388709,
+          "reg_lambda": 0.8365820843458611,
+          "subsample": 0.687505687829228
+        },
+        "cv_rmse": 2.2692191203435264,
+        "n_estimators": 371
+      },
+      "360m": {
+        "best_params": {
+          "colsample_bytree": 0.8232408008069365,
+          "gamma": 0.2019180855290204,
+          "learning_rate": 0.01908491459525742,
+          "max_depth": 5,
+          "min_child_weight": 6,
+          "n_estimators": 467,
+          "reg_alpha": 0.12589114791268208,
+          "reg_lambda": 1.494497011784771,
+          "subsample": 0.7203513239267079
+        },
+        "cv_rmse": 2.849353313446045,
+        "n_estimators": 467
+      }
+    },
+    "lgb": {
+      "60m": {
+        "best_params": {
+          "colsample_bytree": 0.6186662652854461,
+          "learning_rate": 0.1463257726378043,
+          "max_depth": 10,
+          "min_child_samples": 12,
+          "n_estimators": 506,
+          "num_leaves": 26,
+          "reg_alpha": 0.08526206184364576,
+          "reg_lambda": 0.630103185970559,
+          "subsample": 0.9795542149013333
+        },
+        "cv_rmse": 2.2577843753265356,
+        "n_estimators": 506
+      },
+      "180m": {
+        "best_params": {
+          "colsample_bytree": 0.8270801311279966,
+          "learning_rate": 0.014383860943778203,
+          "max_depth": 5,
+          "min_child_samples": 35,
+          "n_estimators": 243,
+          "num_leaves": 53,
+          "reg_alpha": 0.1975751180009072,
+          "reg_lambda": 2.3533177315875884,
+          "subsample": 0.8909087983425683
+        },
+        "cv_rmse": 2.3804979936984547,
+        "n_estimators": 243
+      },
+      "360m": {
+        "best_params": {
+          "colsample_bytree": 0.9861021229056552,
+          "learning_rate": 0.09498479467613585,
+          "max_depth": 8,
+          "min_child_samples": 50,
+          "n_estimators": 356,
+          "num_leaves": 34,
+          "reg_alpha": 0.08263346953150125,
+          "reg_lambda": 0.5312728134823879,
+          "subsample": 0.7693605922825478
+        },
+        "cv_rmse": 2.5460437157949585,
+        "n_estimators": 356
+      }
+    }
+  },
+  "metrik_train": {
+    "Random Forest": {
+      "60m": {
+        "MAE": 0.5606269927908168,
+        "RMSE": 1.41334639685522,
+        "R2": 0.8340288191069423,
+        "MAPE": 0.7259360231290422
+      },
+      "180m": {
+        "MAE": 0.5669131227891896,
+        "RMSE": 1.4003539909483194,
+        "R2": 0.8367948864716934,
+        "MAPE": 0.7324930206411234
+      },
+      "360m": {
+        "MAE": 0.6139628847262113,
+        "RMSE": 1.4650866925516066,
+        "R2": 0.8208230982625618,
+        "MAPE": 0.7914541415893295
+      }
+    },
+    "XGBoost": {
+      "60m": {
+        "MAE": 0.2486391299175265,
+        "RMSE": 0.4188795930516867,
+        "R2": 0.9854214658739855,
+        "MAPE": 0.3224170173961662
+      },
+      "180m": {
+        "MAE": 0.4509009940006264,
+        "RMSE": 0.8812594201837098,
+        "R2": 0.9353653145236454,
+        "MAPE": 0.582337938125369
+      },
+      "360m": {
+        "MAE": 0.5690561983833105,
+        "RMSE": 1.2262233903583877,
+        "R2": 0.8744853071862108,
+        "MAPE": 0.7327017585244495
+      }
+    },
+    "LightGBM": {
+      "60m": {
+        "MAE": 0.27434934358993307,
+        "RMSE": 0.5010656355714601,
+        "R2": 0.9791395011741731,
+        "MAPE": 0.35514675567241255
+      },
+      "180m": {
+        "MAE": 0.6303236460706934,
+        "RMSE": 1.4672823413453866,
+        "R2": 0.820821673207796,
+        "MAPE": 0.8154946161918799
+      },
+      "360m": {
+        "MAE": 0.5181080866626451,
+        "RMSE": 0.9757704501239275,
+        "R2": 0.9205213101853202,
+        "MAPE": 0.6660418803022885
+      }
+    }
+  },
+  "catatan_metodologi": {
+    "early_stopping": "XGBoost/LightGBM: early stopping dihilangkan; n_estimators dari pencarian hiperparameter (TimeSeriesSplit), model final dilatih pada seluruh data latih; data uji tidak dipakai saat pelatihan.",
+    "node3": "Node 3 dikeluarkan dari target dan fitur; sensitivitas pada dataset 3 node.",
+    "segmentasi": "Selisih waktu > 10 menit = segmen baru; semua lag/rolling/EWM/diff per segmen; target via merge_asof (toleransi 2 menit) dan NaN bila beda segmen."
+  }
+}

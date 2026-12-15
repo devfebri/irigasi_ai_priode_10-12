@@ -1,0 +1,148 @@
+{
+  "baris_awal": 78207,
+  "batas_waktu_data": "2026-10-19 08:50:06",
+  "dibuang_timestamp_invalid": 0,
+  "dibuang_duplikat": 58,
+  "dibuang_semua_sensor_tanah_nol": 801,
+  "batas_min_kelembaban_tanah": 10,
+  "invalid_dan_nan_tersisa_per_kolom": {
+    "kelembaban_tanah_1": {
+      "invalid": 16977,
+      "nan_tersisa": 16357
+    },
+    "kelembaban_tanah_2": {
+      "invalid": 9276,
+      "nan_tersisa": 8013
+    },
+    "kelembaban_tanah_3": {
+      "invalid": 3191,
+      "nan_tersisa": 2371
+    },
+    "tekanan_udara_1": {
+      "invalid": 1,
+      "nan_tersisa": 0
+    },
+    "tekanan_udara_2": {
+      "invalid": 66288,
+      "nan_tersisa": 65969
+    },
+    "tekanan_udara_3": {
+      "invalid": 11114,
+      "nan_tersisa": 10340
+    },
+    "kelembaban_udara_1": {
+      "invalid": 0,
+      "nan_tersisa": 0
+    },
+    "kelembaban_udara_2": {
+      "invalid": 10786,
+      "nan_tersisa": 9508
+    },
+    "kelembaban_udara_3": {
+      "invalid": 7815,
+      "nan_tersisa": 6985
+    },
+    "suhu_udara_1": {
+      "invalid": 0,
+      "nan_tersisa": 0
+    },
+    "suhu_udara_2": {
+      "invalid": 10788,
+      "nan_tersisa": 9509
+    },
+    "suhu_udara_3": {
+      "invalid": 7812,
+      "nan_tersisa": 6976
+    }
+  },
+  "outlier_aturan_lama": {
+    "kelembaban_tanah_1": {
+      "batas_bawah": 100.0,
+      "batas_atas": 100.0,
+      "jumlah_outlier": 129
+    },
+    "kelembaban_tanah_2": {
+      "batas_bawah": 0.0,
+      "batas_atas": 100.0,
+      "jumlah_outlier": 0
+    },
+    "kelembaban_tanah_3": {
+      "batas_bawah": 100.0,
+      "batas_atas": 100.0,
+      "jumlah_outlier": 653
+    }
+  },
+  "outlier_mode": "keep",
+  "baris_dibuang_kekosongan_panjang": {
+    "node1_kt_nan": 16358,
+    "node2_kt_nan": 8013,
+    "hanya_kolom_lain_nan": 43496,
+    "total_dibuang": 66101
+  },
+  "baris_valid": 11247,
+  "jumlah_segmen": 38,
+  "jumlah_segmen_ge_24jam": 0,
+  "persen_data_di_segmen_ge_24jam": 0.0,
+  "celah_terpanjang": {
+    "durasi": "0 days 20:42:39",
+    "dari": "2026-10-23 05:52:06",
+    "sampai": "2026-10-24 02:34:45"
+  },
+  "dua_deret_utama": [
+    {
+      "nama": "sebelum celah terpanjang",
+      "awal": "2026-10-19 08:52:06",
+      "akhir": "2026-10-23 05:52:06",
+      "baris": 5154
+    },
+    {
+      "nama": "sesudah celah terpanjang",
+      "awal": "2026-10-24 02:34:45",
+      "akhir": "2026-10-29 16:09:26",
+      "baris": 6093
+    }
+  ],
+  "periode_awal": "2026-10-19 08:52:06",
+  "periode_akhir": "2026-10-29 16:09:26",
+  "qc_node3": {
+    "node1": {
+      "jumlah_nol_mentah": 17795,
+      "lonjakan_abs_diff_gt20_mentah": 707,
+      "lonjakan_abs_diff_gt20_setelah_cleaning": 0,
+      "persen_waktu_ge_99_sejak_30sep": 100.0,
+      "n_sejak_30sep": 60990
+    },
+    "node2": {
+      "jumlah_nol_mentah": 10080,
+      "lonjakan_abs_diff_gt20_mentah": 1499,
+      "lonjakan_abs_diff_gt20_setelah_cleaning": 334,
+      "persen_waktu_ge_99_sejak_30sep": 29.485829667556068,
+      "n_sejak_30sep": 69335
+    },
+    "node3": {
+      "jumlah_nol_mentah": 3995,
+      "lonjakan_abs_diff_gt20_mentah": 918,
+      "lonjakan_abs_diff_gt20_setelah_cleaning": 0,
+      "persen_waktu_ge_99_sejak_30sep": 100.0,
+      "n_sejak_30sep": 74974
+    },
+    "node3_std_sejak_9okt": 0.0,
+    "node3_mean_sejak_9okt": 100.0,
+    "modus_mentah": {
+      "node1": 100.0,
+      "node2": 100.0,
+      "node3": 100.0
+    }
+  },
+  "kolom_pemodelan": [
+    "kelembaban_tanah_1",
+    "kelembaban_tanah_2",
+    "kelembaban_udara_1",
+    "kelembaban_udara_2",
+    "suhu_udara_1",
+    "suhu_udara_2",
+    "tekanan_udara_1",
+    "tekanan_udara_2",
+    "curah_hujan"
+  ]
+}

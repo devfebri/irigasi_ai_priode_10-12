@@ -1,0 +1,92 @@
+{
+  "60m": {
+    "best_params": {
+      "colsample_bytree": 0.6186662652854461,
+      "learning_rate": 0.1463257726378043,
+      "max_depth": 10,
+      "min_child_samples": 12,
+      "n_estimators": 506,
+      "num_leaves": 26,
+      "reg_alpha": 0.08526206184364576,
+      "reg_lambda": 0.630103185970559,
+      "subsample": 0.9795542149013333
+    },
+    "cv_rmse": 2.2577843753265356,
+    "n_estimators": 506,
+    "n_train": 4487,
+    "train_metrics": {
+      "MAE": 0.27434934358993307,
+      "RMSE": 0.5010656355714601,
+      "R2": 0.9791395011741731,
+      "MAPE": 0.35514675567241255
+    },
+    "test_metrics": {
+      "MAE": 1.5294116051924436,
+      "RMSE": 2.261818675578881,
+      "R2": 0.10774579327143341,
+      "MAPE": 1.904053069296869
+    },
+    "model_size_mb": 0.484281,
+    "waktu_latih_detik": 285.8456029891968
+  },
+  "180m": {
+    "best_params": {
+      "colsample_bytree": 0.8270801311279966,
+      "learning_rate": 0.014383860943778203,
+      "max_depth": 5,
+      "min_child_samples": 35,
+      "n_estimators": 243,
+      "num_leaves": 53,
+      "reg_alpha": 0.1975751180009072,
+      "reg_lambda": 2.3533177315875884,
+      "subsample": 0.8909087983425683
+    },
+    "cv_rmse": 2.3804979936984547,
+    "n_estimators": 243,
+    "n_train": 3561,
+    "train_metrics": {
+      "MAE": 0.6303236460706934,
+      "RMSE": 1.4672823413453866,
+      "R2": 0.820821673207796,
+      "MAPE": 0.8154946161918799
+    },
+    "test_metrics": {
+      "MAE": 1.9498073691138909,
+      "RMSE": 2.718877805780552,
+      "R2": -0.8434164264205419,
+      "MAPE": 2.4292304431463596
+    },
+    "model_size_mb": 0.188205,
+    "waktu_latih_detik": 231.74886560440063
+  },
+  "360m": {
+    "best_params": {
+      "colsample_bytree": 0.9861021229056552,
+      "learning_rate": 0.09498479467613585,
+      "max_depth": 8,
+      "min_child_samples": 50,
+      "n_estimators": 356,
+      "num_leaves": 34,
+      "reg_alpha": 0.08263346953150125,
+      "reg_lambda": 0.5312728134823879,
+      "subsample": 0.7693605922825478
+    },
+    "cv_rmse": 2.5460437157949585,
+    "n_estimators": 356,
+    "n_train": 2377,
+    "train_metrics": {
+      "MAE": 0.5181080866626451,
+      "RMSE": 0.9757704501239275,
+      "R2": 0.9205213101853202,
+      "MAPE": 0.6660418803022885
+    },
+    "test_metrics": {
+      "MAE": 2.1501408565661664,
+      "RMSE": 2.832802431496777,
+      "R2": -3.4437947123849533,
+      "MAPE": 2.647816381447352
+    },
+    "model_size_mb": 0.218379,
+    "waktu_latih_detik": 191.60298252105713
+  }
+}
